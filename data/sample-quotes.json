@@ -1,0 +1,239 @@
+[
+  {
+    "id": "q-1001",
+    "job": "Reception desk and shelving",
+    "customer": "Brindlecombe Dental",
+    "contactName": "Priya Nair",
+    "contactEmail": "priya.nair@example.com",
+    "amount": {
+      "micros": 4850000000,
+      "currency": "GBP"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-11-06T09:15:00Z",
+    "quoteFollowUps": 1,
+    "lastFollowUpAt": "2026-11-18T14:30:00Z"
+  },
+  {
+    "id": "q-1002",
+    "job": "Oak staircase, east entrance",
+    "customer": "Wrenhollow Primary School",
+    "contactName": "Marcus Bell",
+    "contactEmail": "marcus.bell@example.com",
+    "amount": {
+      "micros": 12400000000,
+      "currency": "GBP"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-10-26T11:05:00Z",
+    "quoteFollowUps": 2,
+    "lastFollowUpAt": "2026-11-16T09:40:00Z"
+  },
+  {
+    "id": "q-1003",
+    "job": "Bakery counter refit",
+    "customer": "Crumbledon Bakery",
+    "contactName": "Inés Duarte",
+    "contactEmail": "ines.duarte@example.com",
+    "amount": {
+      "micros": 6200000000,
+      "currency": "EUR"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-11-21T08:50:00Z",
+    "quoteFollowUps": 0,
+    "lastFollowUpAt": null
+  },
+  {
+    "id": "q-1004",
+    "job": "Meeting room panelling",
+    "customer": "Copperfinch Studios",
+    "contactName": "Tom Ashdown",
+    "contactEmail": "tom.ashdown@example.com",
+    "amount": {
+      "micros": 7315500000,
+      "currency": "GBP"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-11-14T16:20:00Z",
+    "quoteFollowUps": 0,
+    "lastFollowUpAt": null
+  },
+  {
+    "id": "q-1005",
+    "job": "Twelve reading tables",
+    "customer": "Larkenby Library",
+    "contactName": "Hannah Osei",
+    "contactEmail": "hannah.osei@example.com",
+    "amount": {
+      "micros": 18900000000,
+      "currency": "USD"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-11-09T13:00:00Z",
+    "quoteFollowUps": 1,
+    "lastFollowUpAt": "2026-11-22T10:10:00Z"
+  },
+  {
+    "id": "q-1006",
+    "job": "Shop window frames",
+    "customer": "Thimblewick Fabrics",
+    "contactName": null,
+    "contactEmail": "hello@example.com",
+    "amount": {
+      "micros": 2980000000,
+      "currency": "GBP"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-11-23T09:30:00Z",
+    "quoteFollowUps": 0,
+    "lastFollowUpAt": null
+  },
+  {
+    "id": "q-1007",
+    "job": "Clinic storage wall",
+    "customer": "Saltersby Physio",
+    "contactName": "Dana Whitlock",
+    "contactEmail": "dana.whitlock@example.com",
+    "amount": null,
+    "status": "open",
+    "quoteSentAt": "2026-11-19T15:45:00Z",
+    "quoteFollowUps": 0,
+    "lastFollowUpAt": null
+  },
+  {
+    "id": "q-1008",
+    "job": "Terrace benches",
+    "customer": "Café Marrowby",
+    "contactName": "Luca Ferri",
+    "contactEmail": "luca.ferri@example.com",
+    "amount": {
+      "micros": 3450000000,
+      "currency": "EUR"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-11-11T12:00:00Z",
+    "quoteFollowUps": 2,
+    "lastFollowUpAt": "2026-11-24T08:30:00Z"
+  },
+  {
+    "id": "q-1009",
+    "job": "Cabinet for a 3,000 litre tank",
+    "customer": "Tankerly Aquatics",
+    "contactName": "Ruth Adeyemi",
+    "contactEmail": "ruth.adeyemi@example.com",
+    "amount": {
+      "micros": 5600000000,
+      "currency": "GBP"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-11-17T10:25:00Z",
+    "quoteFollowUps": 0,
+    "lastFollowUpAt": null
+  },
+  {
+    "id": "q-1010",
+    "job": "Boardroom table",
+    "customer": "Quillmere Partners",
+    "contactName": "Owen Pryce",
+    "contactEmail": "owen.pryce@example.com",
+    "amount": {
+      "micros": 9750000000,
+      "currency": "GBP"
+    },
+    "status": "closed",
+    "quoteSentAt": "2026-10-21T09:00:00Z",
+    "quoteFollowUps": 1,
+    "lastFollowUpAt": "2026-10-31T09:00:00Z"
+  },
+  {
+    "id": "q-1011",
+    "job": "Coat pegs and cubbies",
+    "customer": "Dapplecot Nursery",
+    "contactName": "Ella Voss",
+    "contactEmail": "ella.voss@example.com",
+    "amount": {
+      "micros": 1640000000,
+      "currency": "GBP"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-11-27T11:30:00Z",
+    "quoteFollowUps": 0,
+    "lastFollowUpAt": null
+  },
+  {
+    "id": "q-1012",
+    "job": "Booth seating",
+    "customer": "Plumstone Kitchen",
+    "contactName": "Karim Haddad",
+    "contactEmail": "karim.haddad@example.com",
+    "amount": {
+      "micros": 8200000000,
+      "currency": "GBP"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-11-02T14:15:00Z",
+    "quoteFollowUps": 3,
+    "lastFollowUpAt": "2026-11-20T09:20:00Z"
+  },
+  {
+    "id": "q-1013",
+    "job": "Garden office doors",
+    "customer": "Fernbeck Gardens",
+    "contactName": "Sofia Lindqvist",
+    "contactEmail": "sofia.lindqvist@example.com",
+    "amount": {
+      "micros": 2275000000,
+      "currency": "GBP"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-10-31T10:40:00Z",
+    "quoteFollowUps": 1,
+    "lastFollowUpAt": "2026-11-28T16:00:00Z"
+  },
+  {
+    "id": "q-1014",
+    "job": "Display plinths",
+    "customer": "Vantling Gallery",
+    "contactName": "Jonah Reyes",
+    "contactEmail": "jonah.reyes@example.com",
+    "amount": {
+      "micros": 3900000000,
+      "currency": "USD"
+    },
+    "status": "open",
+    "quoteSentAt": null,
+    "quoteFollowUps": 0,
+    "lastFollowUpAt": null
+  },
+  {
+    "id": "q-1015",
+    "job": "Lobby panelling",
+    "customer": "Merrowdale Hotel",
+    "contactName": "Grace Kimani",
+    "contactEmail": "grace.kimani@example.com",
+    "amount": {
+      "micros": 22500000000,
+      "currency": "GBP"
+    },
+    "status": "closed",
+    "quoteSentAt": "2026-11-12T09:50:00Z",
+    "quoteFollowUps": 0,
+    "lastFollowUpAt": null
+  },
+  {
+    "id": "q-1016",
+    "job": "Mezzanine steps",
+    "customer": "Cogsworthy Engineering",
+    "contactName": "Peter Zielinski",
+    "contactEmail": "peter.zielinski@example.com",
+    "amount": {
+      "micros": 4120000000,
+      "currency": "GBP"
+    },
+    "status": "open",
+    "quoteSentAt": "2026-11-30T10:00:00Z",
+    "quoteFollowUps": 0,
+    "lastFollowUpAt": null
+  }
+]

@@ -1,0 +1,10 @@
+node_modules/
+.mastra/
+.data/
+outbox/
+*.db
+*.db-*
+.env
+.env.*
+!.env.example
+.DS_Store

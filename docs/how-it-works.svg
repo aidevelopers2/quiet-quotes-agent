@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420" role="img" aria-labelledby="title description" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">How a follow-up is made</title>
+  <desc id="description">Sent quotes are read, the quiet ones are picked, a draft is written and checked. Then the run stops until you answer. Yes saves the email, edit saves your own text, no saves nothing.</desc>
+  <rect x="0.5" y="0.5" width="839" height="419" rx="12" fill="#faf9f6" stroke="#e3e0d8"/>
+
+  <g fill="#ffffff" stroke="#d9d5cc">
+    <rect x="24" y="28" width="177" height="92" rx="8"/>
+    <rect x="229" y="28" width="177" height="92" rx="8"/>
+    <rect x="434" y="28" width="177" height="92" rx="8"/>
+    <rect x="639" y="28" width="177" height="92" rx="8"/>
+    <rect x="24" y="268" width="248" height="92" rx="8"/>
+    <rect x="296" y="268" width="248" height="92" rx="8"/>
+    <rect x="568" y="268" width="248" height="92" rx="8"/>
+  </g>
+  <rect x="24" y="158" width="792" height="72" rx="8" fill="#e6f0ed" stroke="#2f6f62" stroke-width="1.5"/>
+
+  <g stroke="#8f979e" stroke-width="1.5">
+    <path d="M203 74 H220"/>
+    <path d="M408 74 H425"/>
+    <path d="M613 74 H630"/>
+    <path d="M727 122 V149"/>
+    <path d="M148 232 V259"/>
+    <path d="M420 232 V259"/>
+    <path d="M692 232 V259"/>
+  </g>
+  <g fill="#8f979e">
+    <path d="M227 74 l-8 -4.5 v9 Z"/>
+    <path d="M432 74 l-8 -4.5 v9 Z"/>
+    <path d="M637 74 l-8 -4.5 v9 Z"/>
+    <path d="M727 156 l-4.5 -8 h9 Z"/>
+    <path d="M148 266 l-4.5 -8 h9 Z"/>
+    <path d="M420 266 l-4.5 -8 h9 Z"/>
+    <path d="M692 266 l-4.5 -8 h9 Z"/>
+  </g>
+
+  <g fill="#23282d" font-size="15" font-weight="600">
+    <text x="40" y="56">Sent quotes</text>
+    <text x="245" y="56">Quiet ones</text>
+    <text x="450" y="56">Draft</text>
+    <text x="655" y="56">Check</text>
+    <text x="40" y="296">Yes</text>
+    <text x="312" y="296">Edit</text>
+    <text x="584" y="296">No</text>
+  </g>
+  <text x="40" y="188" fill="#1f5247" font-size="16" font-weight="600">You decide</text>
+
+  <g fill="#545b62" font-size="13">
+    <text x="40" y="80">from a JSON file</text>
+    <text x="40" y="98">or from Twenty</text>
+    <text x="245" y="80">7 days of silence,</text>
+    <text x="245" y="98">fewer than 3 follow-ups</text>
+    <text x="450" y="80">a short email, written</text>
+    <text x="450" y="98">by the model you pick</text>
+    <text x="655" y="80">right job, right price,</text>
+    <text x="655" y="98">no made-up offers</text>
+    <text x="40" y="320">The email is saved as a file</text>
+    <text x="40" y="338">and the follow-up is recorded.</text>
+    <text x="312" y="320">Your own text is checked, saved</text>
+    <text x="312" y="338">as you typed it, and recorded.</text>
+    <text x="584" y="320">Nothing is saved</text>
+    <text x="584" y="338">and nothing is recorded.</text>
+  </g>
+  <text x="40" y="211" fill="#33574f" font-size="13">The run stops here and waits, even through a restart. Until you answer, nothing goes to the outbox.</text>
+  <text x="420" y="392" fill="#545b62" font-size="13" text-anchor="middle">No email is ever sent. You send what is in the outbox yourself.</text>
+</svg>
