@@ -90,7 +90,9 @@ await waiting.resume({ step: 'approve', resumeData: { approved: true, editedText
 
 Quotes can come from [Twenty](https://twenty.com), an open source CRM, instead of the sample file.
 
-1. In Twenty, go to **Settings → Data Model → Opportunities** and add three fields. The API names must be exactly these:
+1. Add three fields to opportunities. The quick way is to install [Quiet Quotes](https://github.com/aidevelopers2/twenty-quiet-quotes), a small Twenty app that brings them. Then set its **Most follow-ups per quote** to 0, because its own daily job counts follow-ups too.
+
+   To add them by hand, go to **Settings → Data Model → Opportunities**. The API names must be exactly these:
 
    | API name         | Type          | Meaning                        |
    | ---------------- | ------------- | ------------------------------ |
@@ -128,13 +130,15 @@ To read quotes from another system, write your own [QuoteSource](src/quotes/sour
 
 ## What has been tested
 
-`npm test` runs without a key and without a live service. It covers the quiet rules at their edges, the check, both sources, and the whole workflow on the real Mastra engine with a real database file: yes, edit, no, a restart, a quote that changes while its draft waits, and a failed update. The demo is tested as a separate program that is closed and started again.
+`npm test` runs without a key and without a live service. It covers the quiet rules at their edges, the check, both sources, and the whole workflow on the real Mastra engine with a real database file: yes, edit, no, a restart, a quote that changes while its draft waits, and a failed update. The demo is tested as a separate program that is closed and started again. GitHub runs all of this for every push to `main`.
 
-Not tested yet:
+Tried by hand on 25 December 2026:
 
-- **A live Twenty workspace.** The tests use a small imitation of its REST API, written from the public documentation. Try it on a test workspace first.
-- **Drafts from a real model.** Only the stand-in has written drafts so far.
-- **The screens of Mastra Studio.** The server behind them was built once, and a draft was edited and approved through its API.
+- **A real Twenty server**, version 2.75 on a test machine. The agent read 228 quotes over two pages, read and updated a single one, and ran the whole demo. A second run found nothing left to do.
+- **Drafts from a real model.** Claude Haiku 5.5 wrote the nine sample drafts. Eight passed the check. The ninth gave the job's name in its own words, and the check said so.
+- **Mastra Studio.** Two runs waited there for an answer, each with its score.
+
+Not tested yet: a model set with `FOLLOW_UP_MODEL` and a key, because the nine drafts came through the Claude Code command line. Twenty's own cloud has not been tried either.
 
 ## Where things are
 

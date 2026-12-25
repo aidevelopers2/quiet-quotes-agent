@@ -80,6 +80,16 @@ describe('before anyone has answered', () => {
   });
 });
 
+describe('started by "mastra dev"', () => {
+  it('uses the files of the project, although Mastra names the .mastra folder inside it', async () => {
+    const { folder, outbox } = makeFolder([makeQuote()]);
+    const { draft, answer } = await startApp(join(folder, '.mastra'));
+    const { runId } = await draft();
+    await answer(runId, { approved: true });
+    expect(readdirSync(outbox)).toEqual(['q-1-follow-up-1.txt']);
+  });
+});
+
 describe('approving', () => {
   it('saves the draft as it was shown and records one follow-up', async () => {
     const [quote, other] = [makeQuote(), makeQuote({ id: 'q-2' })];

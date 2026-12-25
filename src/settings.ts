@@ -1,5 +1,5 @@
 import { mkdirSync } from 'node:fs';
-import { join } from 'node:path';
+import { basename, dirname, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { z } from 'zod';
 import { copySample, jsonQuotes } from './quotes/json-source.ts';
@@ -24,8 +24,9 @@ const env = read(
   }),
 );
 
-// `mastra dev` runs the code from another folder and passes the project folder in this variable.
-const project = process.env.MASTRA_PROJECT_ROOT ?? process.cwd();
+// Mastra runs its server from another folder and names the project here. `mastra dev` names the .mastra folder inside it.
+const root = process.env.MASTRA_PROJECT_ROOT ?? process.cwd();
+const project = basename(root) === '.mastra' ? dirname(root) : root;
 const data = join(project, '.data');
 mkdirSync(data, { recursive: true });
 
